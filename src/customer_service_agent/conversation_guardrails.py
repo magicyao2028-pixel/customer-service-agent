@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Synthetic conversation regressions; no customer reply or platform write."""
 from __future__ import annotations
 

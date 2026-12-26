@@ -1,7 +1,7 @@
 # Customer Service Agent
 
 [![CI](https://github.com/magicyao2028-pixel/customer-service-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/magicyao2028-pixel/customer-service-agent/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 > 中文介绍：这是一个面向中小企业客服转型的离线 Agent 工作流原型。它对客户工单进行敏感信息脱敏、问题分类、政策检索、优先级与时限判断，并生成带政策引用的回复草稿和人工交接包。安全事件和明确升级信号必须转交人工；没有匹配政策时主动停止，而不是编造答案。公开版使用合成工单和政策，不连接真实客服平台、不调用付费 API，也不声称已经替代人工客服。
 
@@ -150,4 +150,4 @@ The optional `local_vector` mode is a deterministic, dependency-free character/t
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+This project uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It permits commercial use subject to the exclusions in Section 2, including Anthropic and its affiliates. Redistributors must preserve the required notices and exclusions. Third-party materials retain their own licenses.

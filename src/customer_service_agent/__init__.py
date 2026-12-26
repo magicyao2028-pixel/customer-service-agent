@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Grounded customer-service triage and human-handoff workflow."""
 
 from .agent import CustomerServiceAgent

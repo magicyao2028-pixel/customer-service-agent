@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 const analysisDate="2026-08-12";
 const policies=[
   {id:"POL-RET-000",category:"damaged product",title:"Legacy Damaged Product Review",updated:"2026-01-01",effective:"2026-01-01",reviewDue:"2026-12-31",supersedes:[],priority:"medium",sla:360,owner:"Returns Support",keywords:["damaged","broken","leaking","crushed","photo evidence"],escalate:["chargeback"],evidence:["order number","photo of the damage"]},

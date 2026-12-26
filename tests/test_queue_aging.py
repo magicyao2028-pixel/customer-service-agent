@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import unittest
 
 from customer_service_agent.queue_aging import summarize_owner_queue_aging
